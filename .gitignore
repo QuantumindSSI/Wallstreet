@@ -1,0 +1,54 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv
+.env
+.python-version
+ruff_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.pyright/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Build / dist
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Data / results
+*.json
+nine_pass_results/
+strategy_results_*.json
+
+# Nested sub-repo (keep separate)
+OpenBB/
+
+# Secrets
+*.key
+*.pem
+secrets/
